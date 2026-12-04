@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:21:15.490Z",
+ "updated": "2026-12-04T19:43:02.066Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -833,7 +833,7 @@
     "49 CFR 190, 191, 192, 193, 194, 195, 196, 198, 199, 107, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180"
    ],
    "counts": {
-    "amendments": 238,
+    "amendments": 241,
     "finalRules": 2,
     "proposedRules": 2,
     "openComments": 2
@@ -876,6 +876,39 @@
     }
    ],
    "items": [
+    {
+     "kind": "amendment",
+     "date": "2026-12-02",
+     "title": 49,
+     "part": "171",
+     "identifier": "171.8",
+     "name": "§ 171.8 Definitions and abbreviations.",
+     "removed": false,
+     "citation": "49 CFR 171.8",
+     "url": "https://www.ecfr.gov/on/2026-12-02/title-49/section-171.8"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-12-02",
+     "title": 49,
+     "part": "172",
+     "identifier": "172.101",
+     "name": "§ 172.101 Purpose and use of the hazardous materials table.",
+     "removed": false,
+     "citation": "49 CFR 172.101",
+     "url": "https://www.ecfr.gov/on/2026-12-02/title-49/section-172.101"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-12-02",
+     "title": 49,
+     "part": "173",
+     "identifier": "173.29",
+     "name": "§ 173.29 Empty packagings.",
+     "removed": false,
+     "citation": "49 CFR 173.29",
+     "url": "https://www.ecfr.gov/on/2026-12-02/title-49/section-173.29"
+    },
     {
      "kind": "proposed-rule",
      "date": "2026-11-03",
