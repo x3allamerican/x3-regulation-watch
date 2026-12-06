@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:14:36.503Z",
+ "updated": "2026-12-06T19:15:47.720Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -834,7 +834,7 @@
    ],
    "counts": {
     "amendments": 241,
-    "finalRules": 2,
+    "finalRules": 1,
     "proposedRules": 2,
     "openComments": 2
    },
@@ -1710,23 +1710,6 @@
      "removed": false,
      "citation": "49 CFR 173.65",
      "url": "https://www.ecfr.gov/on/2026-08-07/title-49/section-173.65"
-    },
-    {
-     "kind": "final-rule",
-     "date": "2026-08-07",
-     "title": "Hazardous Materials: Allowing Fireworks Certification Agencies (FCAs) To Approve Professional Fireworks",
-     "action": "Final rule.",
-     "documentNumber": "2026-16111",
-     "cfr": [
-      "49 CFR 107",
-      "49 CFR 171",
-      "49 CFR 172",
-      "49 CFR 173"
-     ],
-     "commentsClose": null,
-     "effective": "2026-09-08",
-     "summary": "This final rule expands the authority of a Fireworks Certification Agency (FCA) to obtain the ability to approve fireworks constructed to certain requirements. These amendments will streamline PHMSA's fireworks approval process and provide the industry with improved regulatory flexibility.",
-     "url": "https://www.federalregister.gov/documents/2026/08/07/2026-16111/hazardous-materials-allowing-fireworks-certification-agencies-fcas-to-approve-professional-fireworks"
     },
     {
      "kind": "amendment",

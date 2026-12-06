@@ -4,7 +4,7 @@
   <title>X3 Regulation Watch: Pipeline and hazmat (PHMSA)</title>
   <link href="https://x3allamerican.github.io/x3-regulation-watch/"/>
   <link rel="self" href="https://x3allamerican.github.io/x3-regulation-watch/pipeline.xml"/>
-  <updated>2026-12-05T19:14:36.503Z</updated>
+  <updated>2026-12-06T19:15:47.720Z</updated>
   <author><name>X3 Regulation Watch</name></author>
   <entry>
     <id>https://www.ecfr.gov/on/2026-12-02/title-49/section-171.8#2026-12-02</id>
@@ -525,13 +525,6 @@
     <summary>49 CFR 173.65 was amended effective 2026-08-07.</summary>
   </entry>
   <entry>
-    <id>https://www.federalregister.gov/documents/2026/08/07/2026-16111/hazardous-materials-allowing-fireworks-certification-agencies-fcas-to-approve-professional-fireworks#2026-08-07</id>
-    <title>Final rule: Hazardous Materials: Allowing Fireworks Certification Agencies (FCAs) To Approve Professional Fireworks</title>
-    <link href="https://www.federalregister.gov/documents/2026/08/07/2026-16111/hazardous-materials-allowing-fireworks-certification-agencies-fcas-to-approve-professional-fireworks"/>
-    <updated>2026-08-07T00:00:00Z</updated>
-    <summary>Final rule. This final rule expands the authority of a Fireworks Certification Agency (FCA) to obtain the ability to approve fireworks constructed to certain requirements. These amendments will streamline PHMSA&apos;s fireworks approval process and provide the industry with improved regulatory flexibility. Affects 49 CFR 107, 49 CFR 171, 49 CFR 172, 49 CFR 173.  Effective 2026-09-08.</summary>
-  </entry>
-  <entry>
     <id>https://www.ecfr.gov/on/2026-08-04/title-49/section-107.109#2026-08-04</id>
     <title>Amended: § 107.109 Application for renewal.</title>
     <link href="https://www.ecfr.gov/on/2026-08-04/title-49/section-107.109"/>
@@ -705,5 +698,12 @@
     <link href="https://www.ecfr.gov/on/2026-08-04/title-49/section-174.101"/>
     <updated>2026-08-04T00:00:00Z</updated>
     <summary>49 CFR 174.101 was amended effective 2026-08-04.</summary>
+  </entry>
+  <entry>
+    <id>https://www.ecfr.gov/on/2026-08-04/title-49/section-174.112#2026-08-04</id>
+    <title>Amended: § 174.112 Loading Division 1.3 materials and Division 1.2 (explosive) materials (Also see § 174.101).</title>
+    <link href="https://www.ecfr.gov/on/2026-08-04/title-49/section-174.112"/>
+    <updated>2026-08-04T00:00:00Z</updated>
+    <summary>49 CFR 174.112 was amended effective 2026-08-04.</summary>
   </entry>
 </feed>
