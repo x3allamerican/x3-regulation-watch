@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:22:35.529Z",
+ "updated": "2026-12-10T01:29:46.979Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -13,7 +13,7 @@
    "counts": {
     "amendments": 65,
     "finalRules": 1,
-    "proposedRules": 1,
+    "proposedRules": 0,
     "openComments": 0
    },
    "openComments": [],
@@ -42,21 +42,6 @@
      "effective": "2026-10-05",
      "summary": "FMCSA amends its emergency declaration regulations to revise from 14 days to 30 days the length of the relief automatically triggered subsequent to a regional declaration of emergency by a Governor of a State, the Governor's authorized representative, or FMCSA. This action is in response to several petitions for reconsideration received after publication of a final rule in October 2023.",
      "url": "https://www.federalregister.gov/documents/2026/10/05/2026-20325/clarification-to-the-applicability-of-emergency-exemptions-response-to-petitions-for-reconsideration"
-    },
-    {
-     "kind": "proposed-rule",
-     "date": "2026-08-10",
-     "title": "English Language Proficiency; Out of Service Criteria",
-     "action": "Notice of proposed rulemaking (NPRM).",
-     "documentNumber": "2026-16288",
-     "cfr": [
-      "49 CFR 390",
-      "49 CFR 391"
-     ],
-     "commentsClose": "2026-10-09",
-     "effective": null,
-     "summary": "FMCSA proposes to codify the English language proficiency (ELP) driver qualification requirement as an out-of-service (OOS) violation. The rulemaking would ensure uniform enforcement by aligning the Federal Motor Carrier Safety Regulations (FMCSR) with the current enforcement tolerances in the North American Standard Out-of-Service Criteria issued by the Commercial Vehicle Safety Alliance (CVSA). The rulemaking responds to a petition from CVSA.",
-     "url": "https://www.federalregister.gov/documents/2026/08/10/2026-16288/english-language-proficiency-out-of-service-criteria"
     },
     {
      "kind": "amendment",
