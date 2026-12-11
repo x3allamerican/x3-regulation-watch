@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:29:46.979Z",
+ "updated": "2026-12-11T04:23:34.968Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -757,7 +757,7 @@
     "29 CFR 1904, 1910, 1926"
    ],
    "counts": {
-    "amendments": 4,
+    "amendments": 17,
     "finalRules": 0,
     "proposedRules": 0,
     "openComments": 0
@@ -796,6 +796,149 @@
      "removed": false,
      "citation": "29 CFR 1910.6",
      "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.6"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.94",
+     "name": "§ 1910.94 Ventilation.",
+     "removed": false,
+     "citation": "29 CFR 1910.94",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.94"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.95",
+     "name": "§ 1910.95 Occupational noise exposure.",
+     "removed": false,
+     "citation": "29 CFR 1910.95",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.95"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.106",
+     "name": "§ 1910.106 Flammable liquids.",
+     "removed": false,
+     "citation": "29 CFR 1910.106",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.106"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.107",
+     "name": "§ 1910.107 Spray finishing using flammable and combustible materials.",
+     "removed": false,
+     "citation": "29 CFR 1910.107",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.107"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.110",
+     "name": "§ 1910.110 Storage and handling of liquefied petroleum gases.",
+     "removed": false,
+     "citation": "29 CFR 1910.110",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.110"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.133",
+     "name": "§ 1910.133 Eye and face protection.",
+     "removed": false,
+     "citation": "29 CFR 1910.133",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.133"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.141",
+     "name": "§ 1910.141 Sanitation.",
+     "removed": false,
+     "citation": "29 CFR 1910.141",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.141"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.184",
+     "name": "§ 1910.184 Slings.",
+     "removed": false,
+     "citation": "29 CFR 1910.184",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.184"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.211",
+     "name": "§ 1910.211 Definitions.",
+     "removed": false,
+     "citation": "29 CFR 1910.211",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.211"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.215",
+     "name": "§ 1910.215 Abrasive wheel machinery.",
+     "removed": false,
+     "citation": "29 CFR 1910.215",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.215"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.217",
+     "name": "§ 1910.217 Mechanical power presses.",
+     "removed": false,
+     "citation": "29 CFR 1910.217",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.217"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.252",
+     "name": "§ 1910.252 General requirements.",
+     "removed": false,
+     "citation": "29 CFR 1910.252",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.252"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-01-08",
+     "title": 29,
+     "part": "1910",
+     "identifier": "1910.262",
+     "name": "§ 1910.262 Textiles.",
+     "removed": false,
+     "citation": "29 CFR 1910.262",
+     "url": "https://www.ecfr.gov/on/2026-01-08/title-29/section-1910.262"
     },
     {
      "kind": "amendment",
