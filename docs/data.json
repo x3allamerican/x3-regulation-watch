@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:11:07.318Z",
+ "updated": "2026-12-13T02:51:30.899Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -963,10 +963,25 @@
    "counts": {
     "amendments": 241,
     "finalRules": 1,
-    "proposedRules": 2,
-    "openComments": 2
+    "proposedRules": 3,
+    "openComments": 3
    },
    "openComments": [
+    {
+     "kind": "proposed-rule",
+     "date": "2026-12-14",
+     "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
+     "action": "Notice of proposed rulemaking (NPRM); extension of comment period.",
+     "documentNumber": "2026-25324",
+     "cfr": [
+      "49 CFR 191",
+      "49 CFR 193"
+     ],
+     "commentsClose": "2027-01-19",
+     "effective": null,
+     "summary": "On November 3, 2026, PHMSA published a notice of proposed rulemaking (NPRM), titled \"Pipeline Safety: Amendments to Liquefied Natural Gas Facilities,\" in the Federal Register which proposes updates to regulations for liquefied natural gas (LNG) facilities by incorporating by reference the most recent industry safety standards and making other changes to account for more than two decades of improvements and technological advancements. The rulemaking also responds to Congressional mandates directing PHMSA to integrate risk- based regulatory approaches for certain LNG facilities. PHMSA originally scheduled the public comment period for the proposed rule to close on January 4, 2027. PHMSA received two requests from three stakeholders to extend the comment period an additional 30 days. Based on those requests, PHMSA is extending the comment period an additional 15 days, from January 4, 2027 to January 19, 2027.",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25324/pipeline-safety-amendments-to-liquefied-natural-gas-facilities-extension-of-comment-period"
+    },
     {
      "kind": "proposed-rule",
      "date": "2026-11-03",
@@ -1004,6 +1019,21 @@
     }
    ],
    "items": [
+    {
+     "kind": "proposed-rule",
+     "date": "2026-12-14",
+     "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
+     "action": "Notice of proposed rulemaking (NPRM); extension of comment period.",
+     "documentNumber": "2026-25324",
+     "cfr": [
+      "49 CFR 191",
+      "49 CFR 193"
+     ],
+     "commentsClose": "2027-01-19",
+     "effective": null,
+     "summary": "On November 3, 2026, PHMSA published a notice of proposed rulemaking (NPRM), titled \"Pipeline Safety: Amendments to Liquefied Natural Gas Facilities,\" in the Federal Register which proposes updates to regulations for liquefied natural gas (LNG) facilities by incorporating by reference the most recent industry safety standards and making other changes to account for more than two decades of improvements and technological advancements. The rulemaking also responds to Congressional mandates directing PHMSA to integrate risk- based regulatory approaches for certain LNG facilities. PHMSA originally scheduled the public comment period for the proposed rule to close on January 4, 2027. PHMSA received two requests from three stakeholders to extend the comment period an additional 30 days. Based on those requests, PHMSA is extending the comment period an additional 15 days, from January 4, 2027 to January 19, 2027.",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25324/pipeline-safety-amendments-to-liquefied-natural-gas-facilities-extension-of-comment-period"
+    },
     {
      "kind": "amendment",
      "date": "2026-12-02",
