@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:38:35.372Z",
+ "updated": "2026-12-16T05:01:39.704Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -12,12 +12,55 @@
    ],
    "counts": {
     "amendments": 65,
-    "finalRules": 1,
-    "proposedRules": 0,
-    "openComments": 0
+    "finalRules": 2,
+    "proposedRules": 1,
+    "openComments": 1
    },
-   "openComments": [],
+   "openComments": [
+    {
+     "kind": "proposed-rule",
+     "date": "2026-12-15",
+     "title": "Incorporation by Reference; North American Standard Out-of-Service Criteria; Hazardous Materials Safety Permits (2026)",
+     "action": "Supplemental notice of proposed rulemaking (SNPRM).",
+     "documentNumber": "2026-25467",
+     "cfr": [
+      "49 CFR 385"
+     ],
+     "commentsClose": "2027-01-14",
+     "effective": null,
+     "summary": "This document supplements FMCSA's November 2025 notice of proposed rulemaking (NPRM) to incorporate by reference the April 1, 2025 edition of the Commercial Vehicle Safety Alliance (CVSA) Out-of- Service Criteria (OOSC) for inspections of shipments of transuranic waste and highway route-controlled quantities (HRCQs) of radioactive material (RAM). This action is being taken to incorporate by reference the April 1, 2026 edition, which includes changes made subsequent to the April 1, 2025 edition that, under the previous proposal, would have replaced the current reference to the April 1, 2024 edition.",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25467/incorporation-by-reference-north-american-standard-out-of-service-criteria-hazardous-materials"
+    }
+   ],
    "items": [
+    {
+     "kind": "final-rule",
+     "date": "2026-12-15",
+     "title": "Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles; Technical Amendment",
+     "action": "Final rule; technical amendment.",
+     "documentNumber": "2026-25469",
+     "cfr": [
+      "49 CFR 395"
+     ],
+     "commentsClose": null,
+     "effective": "2026-12-15",
+     "summary": "In a final rule published in the Federal Register on June 22, 2026, FMCSA amended the Federal Motor Carrier Safety Regulations to rescind the requirement that a copy of the electronic logging device (ELD) operator's manual be kept in each commercial motor vehicle (CMV). FMCSA reinstates the prior paragraph numbering for administrative reasons.",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25469/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial"
+    },
+    {
+     "kind": "proposed-rule",
+     "date": "2026-12-15",
+     "title": "Incorporation by Reference; North American Standard Out-of-Service Criteria; Hazardous Materials Safety Permits (2026)",
+     "action": "Supplemental notice of proposed rulemaking (SNPRM).",
+     "documentNumber": "2026-25467",
+     "cfr": [
+      "49 CFR 385"
+     ],
+     "commentsClose": "2027-01-14",
+     "effective": null,
+     "summary": "This document supplements FMCSA's November 2025 notice of proposed rulemaking (NPRM) to incorporate by reference the April 1, 2025 edition of the Commercial Vehicle Safety Alliance (CVSA) Out-of- Service Criteria (OOSC) for inspections of shipments of transuranic waste and highway route-controlled quantities (HRCQs) of radioactive material (RAM). This action is being taken to incorporate by reference the April 1, 2026 edition, which includes changes made subsequent to the April 1, 2025 edition that, under the previous proposal, would have replaced the current reference to the April 1, 2024 edition.",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25467/incorporation-by-reference-north-american-standard-out-of-service-criteria-hazardous-materials"
+    },
     {
      "kind": "amendment",
      "date": "2026-10-05",
