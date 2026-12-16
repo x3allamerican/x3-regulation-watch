@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:01:39.704Z",
+ "updated": "2026-12-16T20:16:13.193Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -3794,7 +3794,7 @@
    ],
    "counts": {
     "amendments": 62,
-    "finalRules": 2,
+    "finalRules": 3,
     "proposedRules": 1,
     "openComments": 1
    },
@@ -3816,6 +3816,26 @@
     }
    ],
    "items": [
+    {
+     "kind": "final-rule",
+     "date": "2026-12-16",
+     "title": "Lake America Technical Amendment",
+     "action": "Final rule.",
+     "documentNumber": "2026-25631",
+     "cfr": [
+      "33 CFR 151",
+      "33 CFR 154",
+      "33 CFR 155",
+      "33 CFR 160",
+      "33 CFR 165",
+      "33 CFR 175",
+      "46 CFR 401"
+     ],
+     "commentsClose": null,
+     "effective": "2026-12-16",
+     "summary": "In keeping with the Executive Order titled \"Honoring the American History of the Great Lakes and Renaming Lake Ontario as Lake America,\" the Coast Guard is amending its regulations to update the name of \"Lake Ontario\" to \"Lake America.\"",
+     "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment"
+    },
     {
      "kind": "amendment",
      "date": "2026-10-26",
