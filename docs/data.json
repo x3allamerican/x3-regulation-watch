@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:16:13.193Z",
+ "updated": "2026-12-17T17:13:13.406Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -11,7 +11,7 @@
     "49 CFR 40, 380, 382, 383, 385, 387, 390, 391, 392, 393, 395, 396"
    ],
    "counts": {
-    "amendments": 65,
+    "amendments": 66,
     "finalRules": 2,
     "proposedRules": 1,
     "openComments": 1
@@ -33,6 +33,17 @@
     }
    ],
    "items": [
+    {
+     "kind": "amendment",
+     "date": "2026-12-15",
+     "title": 49,
+     "part": "395",
+     "identifier": "395.22",
+     "name": "§ 395.22 Motor carrier responsibilities—In general.",
+     "removed": false,
+     "citation": "49 CFR 395.22",
+     "url": "https://www.ecfr.gov/on/2026-12-15/title-49/section-395.22"
+    },
     {
      "kind": "final-rule",
      "date": "2026-12-15",
