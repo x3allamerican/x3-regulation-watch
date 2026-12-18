@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:13:13.406Z",
+ "updated": "2026-12-18T16:45:49.352Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -3804,7 +3804,7 @@
     "33 CFR 96, 101, 104, 155, 164"
    ],
    "counts": {
-    "amendments": 62,
+    "amendments": 64,
     "finalRules": 3,
     "proposedRules": 1,
     "openComments": 1
@@ -3827,6 +3827,28 @@
     }
    ],
    "items": [
+    {
+     "kind": "amendment",
+     "date": "2026-12-16",
+     "title": 33,
+     "part": "155",
+     "identifier": "155.1020",
+     "name": "§ 155.1020 Definitions.",
+     "removed": false,
+     "citation": "33 CFR 155.1020",
+     "url": "https://www.ecfr.gov/on/2026-12-16/title-33/section-155.1020"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-12-16",
+     "title": 33,
+     "part": "155",
+     "identifier": "155.4025",
+     "name": "§ 155.4025 Definitions.",
+     "removed": false,
+     "citation": "33 CFR 155.4025",
+     "url": "https://www.ecfr.gov/on/2026-12-16/title-33/section-155.4025"
+    },
     {
      "kind": "final-rule",
      "date": "2026-12-16",
