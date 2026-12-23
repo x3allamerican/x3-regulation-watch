@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:57:53.090Z",
+ "updated": "2026-12-23T17:53:49.975Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -852,7 +852,7 @@
    "counts": {
     "amendments": 206,
     "finalRules": 1,
-    "proposedRules": 4,
+    "proposedRules": 5,
     "openComments": 3
    },
    "openComments": [
@@ -908,6 +908,21 @@
     }
    ],
    "items": [
+    {
+     "kind": "proposed-rule",
+     "date": "2026-12-23",
+     "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines; Correction",
+     "action": "Notice of advisory committee meetings; correction.",
+     "documentNumber": "2026-26178",
+     "cfr": [
+      "49 CFR 192",
+      "49 CFR 195"
+     ],
+     "commentsClose": null,
+     "effective": "2026-12-23",
+     "summary": "This document corrects a notice extending to January 4, 2027, the public comment period following the public advisory committee meetings on the \"Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines\" proposed rule.",
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26178/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines-correction"
+    },
     {
      "kind": "proposed-rule",
      "date": "2026-12-21",
