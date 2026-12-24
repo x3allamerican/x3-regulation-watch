@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:53:49.975Z",
+ "updated": "2026-12-24T17:42:56.623Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -791,11 +791,40 @@
    "counts": {
     "amendments": 4,
     "finalRules": 0,
-    "proposedRules": 0,
-    "openComments": 0
+    "proposedRules": 1,
+    "openComments": 1
    },
-   "openComments": [],
+   "openComments": [
+    {
+     "kind": "proposed-rule",
+     "date": "2026-12-28",
+     "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+     "action": "Proposed rule; request for comments.",
+     "documentNumber": "2026-26294",
+     "cfr": [
+      "29 CFR 1910"
+     ],
+     "commentsClose": "2027-02-26",
+     "effective": null,
+     "summary": "OSHA is proposing to add an additional controlled negative pressure (CNP) REDON quantitative fit testing protocol to its Respiratory Protection standard (29 CFR 1910.134). Employers in the general industry, maritime industry, and construction industry would be able to use this new protocol. The proposed protocol is a variation of the existing OSHA-accepted CNP REDON protocol. The proposed protocol modifies the existing CNP REDON protocol by eliminating the 30 second wait periods before the first two test exercises (facing forward and bending over), reducing the test duration by one minute. The proposed protocol would additionally make the second redonning of the respirator optional, potentially further reducing the test duration by the time required to perform the second redonning. Although OSHA is proposing the second redonning step as optional, OSHA is also considering retaining the second redonning step as a required exercise in any final protocol. If approved, the shortened REDON protocol would be an alternative to the existing quantitative fit testing protocols already listed in Part I.C of Appendix A of the Respiratory Protection standard. The agency requests comment on all aspects of the proposed rule.",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard"
+    }
+   ],
    "items": [
+    {
+     "kind": "proposed-rule",
+     "date": "2026-12-28",
+     "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+     "action": "Proposed rule; request for comments.",
+     "documentNumber": "2026-26294",
+     "cfr": [
+      "29 CFR 1910"
+     ],
+     "commentsClose": "2027-02-26",
+     "effective": null,
+     "summary": "OSHA is proposing to add an additional controlled negative pressure (CNP) REDON quantitative fit testing protocol to its Respiratory Protection standard (29 CFR 1910.134). Employers in the general industry, maritime industry, and construction industry would be able to use this new protocol. The proposed protocol is a variation of the existing OSHA-accepted CNP REDON protocol. The proposed protocol modifies the existing CNP REDON protocol by eliminating the 30 second wait periods before the first two test exercises (facing forward and bending over), reducing the test duration by one minute. The proposed protocol would additionally make the second redonning of the respirator optional, potentially further reducing the test duration by the time required to perform the second redonning. Although OSHA is proposing the second redonning step as optional, OSHA is also considering retaining the second redonning step as a required exercise in any final protocol. If approved, the shortened REDON protocol would be an alternative to the existing quantitative fit testing protocols already listed in Part I.C of Appendix A of the Respiratory Protection standard. The agency requests comment on all aspects of the proposed rule.",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard"
+    },
     {
      "kind": "amendment",
      "date": "2026-02-13",
@@ -851,7 +880,7 @@
    ],
    "counts": {
     "amendments": 206,
-    "finalRules": 1,
+    "finalRules": 2,
     "proposedRules": 5,
     "openComments": 3
    },
@@ -908,6 +937,27 @@
     }
    ],
    "items": [
+    {
+     "kind": "final-rule",
+     "date": "2026-12-28",
+     "title": "Hazardous Materials: Harmonization With International Standards",
+     "action": "Final rule.",
+     "documentNumber": "2026-26340",
+     "cfr": [
+      "49 CFR 107",
+      "49 CFR 171",
+      "49 CFR 172",
+      "49 CFR 173",
+      "49 CFR 175",
+      "49 CFR 176",
+      "49 CFR 178",
+      "49 CFR 180"
+     ],
+     "commentsClose": null,
+     "effective": "2027-01-27",
+     "summary": "PHMSA is amending the Hazardous Materials Regulations (HMR) to maintain alignment with the latest international standards. These amendments update certain proper shipping names, hazard classes, packing groups, special provisions, packaging authorizations, air transport quantity limitations, and vessel stowage requirements. PHMSA is also withdrawing the related Notice of Enforcement Policy Regarding International Standards because this final rule makes the document unnecessary.",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards"
+    },
     {
      "kind": "proposed-rule",
      "date": "2026-12-23",
