@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:29:18.533Z",
+ "updated": "2026-12-29T18:48:59.849Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -882,7 +882,7 @@
     "amendments": 206,
     "finalRules": 2,
     "proposedRules": 5,
-    "openComments": 3
+    "openComments": 2
    },
    "openComments": [
     {
@@ -914,26 +914,6 @@
      "effective": null,
      "summary": "PHMSA proposes updating its regulations for liquefied natural gas (LNG) facilities to incorporate by reference the most recent industry safety standards and to make other changes to account for more than two decades of improvements and technological advancements. This rulemaking also responds to congressional mandates directing PHMSA to integrate risk-based regulatory approaches for certain LNG facilities.",
      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22396/pipeline-safety-amendments-to-liquefied-natural-gas-facilities"
-    },
-    {
-     "kind": "proposed-rule",
-     "date": "2026-10-27",
-     "title": "Hazardous Materials: Harmonization With International Standards",
-     "action": "Notice of proposed rulemaking (NPRM).",
-     "documentNumber": "2026-21922",
-     "cfr": [
-      "49 CFR 171",
-      "49 CFR 172",
-      "49 CFR 173",
-      "49 CFR 175",
-      "49 CFR 176",
-      "49 CFR 178",
-      "49 CFR 180"
-     ],
-     "commentsClose": "2026-12-28",
-     "effective": null,
-     "summary": "PHMSA proposes to update the Hazardous Materials Regulations to adopt certain international regulations and standards related to proper shipping names, hazard classes, packing groups, special provisions, packaging authorizations, air transport quantity limitations, and vessel stowage requirements. These proposed amendments are intended to maintain consistency with the latest international regulations and standards, to reduce costs to entities or individuals within the United States, and to lower the cost of regulations on the U.S. economy.",
-     "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21922/hazardous-materials-harmonization-with-international-standards"
     }
    ],
    "items": [
