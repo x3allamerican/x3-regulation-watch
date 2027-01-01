@@ -4,8 +4,29 @@
   <title>X3 Regulation Watch: Pipeline and hazmat (PHMSA)</title>
   <link href="https://x3allamerican.github.io/x3-regulation-watch/"/>
   <link rel="self" href="https://x3allamerican.github.io/x3-regulation-watch/pipeline.xml"/>
-  <updated>2026-12-31T18:42:48.769Z</updated>
+  <updated>2027-01-01T18:51:04.587Z</updated>
   <author><name>X3 Regulation Watch</name></author>
+  <entry>
+    <id>https://www.ecfr.gov/on/2026-12-29/title-49/section-191.11#2026-12-29</id>
+    <title>Amended: § 191.11 Distribution system: Annual report.</title>
+    <link href="https://www.ecfr.gov/on/2026-12-29/title-49/section-191.11"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>49 CFR 191.11 was amended effective 2026-12-29.</summary>
+  </entry>
+  <entry>
+    <id>https://www.ecfr.gov/on/2026-12-29/title-49/section-191.17#2026-12-29</id>
+    <title>Amended: § 191.17 Transmission systems; gathering systems; liquefied natural gas facilities; and underground natural gas storage facilities: Annual report.</title>
+    <link href="https://www.ecfr.gov/on/2026-12-29/title-49/section-191.17"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>49 CFR 191.17 was amended effective 2026-12-29.</summary>
+  </entry>
+  <entry>
+    <id>https://www.ecfr.gov/on/2026-12-29/title-49/section-191.29#2026-12-29</id>
+    <title>Amended: § 191.29 National Pipeline Mapping System.</title>
+    <link href="https://www.ecfr.gov/on/2026-12-29/title-49/section-191.29"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>49 CFR 191.29 was amended effective 2026-12-29.</summary>
+  </entry>
   <entry>
     <id>https://www.federalregister.gov/documents/2026/12/29/2026-26384/pipeline-safety-adjust-annual-report-deadlines#2026-12-29</id>
     <title>Final rule: Pipeline Safety: Adjust Annual Report Deadlines</title>
@@ -684,26 +705,5 @@
     <link href="https://www.ecfr.gov/on/2026-09-03/title-49/section-173.6"/>
     <updated>2026-09-03T00:00:00Z</updated>
     <summary>49 CFR 173.6 was amended effective 2026-09-03.</summary>
-  </entry>
-  <entry>
-    <id>https://www.ecfr.gov/on/2026-09-03/title-49/section-173.23#2026-09-03</id>
-    <title>Amended: § 173.23 Previously authorized packaging.</title>
-    <link href="https://www.ecfr.gov/on/2026-09-03/title-49/section-173.23"/>
-    <updated>2026-09-03T00:00:00Z</updated>
-    <summary>49 CFR 173.23 was amended effective 2026-09-03.</summary>
-  </entry>
-  <entry>
-    <id>https://www.ecfr.gov/on/2026-09-03/title-49/section-173.25#2026-09-03</id>
-    <title>Amended: § 173.25 Authorized packagings and overpacks.</title>
-    <link href="https://www.ecfr.gov/on/2026-09-03/title-49/section-173.25"/>
-    <updated>2026-09-03T00:00:00Z</updated>
-    <summary>49 CFR 173.25 was amended effective 2026-09-03.</summary>
-  </entry>
-  <entry>
-    <id>https://www.ecfr.gov/on/2026-09-03/title-49/section-173.29#2026-09-03</id>
-    <title>Amended: § 173.29 Empty packagings.</title>
-    <link href="https://www.ecfr.gov/on/2026-09-03/title-49/section-173.29"/>
-    <updated>2026-09-03T00:00:00Z</updated>
-    <summary>49 CFR 173.29 was amended effective 2026-09-03.</summary>
   </entry>
 </feed>

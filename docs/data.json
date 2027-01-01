@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:42:48.769Z",
+ "updated": "2027-01-01T18:51:04.587Z",
  "lookbackDays": 365,
  "federalRegisterDays": 120,
  "groups": [
@@ -879,7 +879,7 @@
     "49 CFR 190, 191, 192, 193, 194, 195, 196, 198, 199, 107, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180"
    ],
    "counts": {
-    "amendments": 248,
+    "amendments": 251,
     "finalRules": 3,
     "proposedRules": 5,
     "openComments": 2
@@ -917,6 +917,39 @@
     }
    ],
    "items": [
+    {
+     "kind": "amendment",
+     "date": "2026-12-29",
+     "title": 49,
+     "part": "191",
+     "identifier": "191.11",
+     "name": "§ 191.11 Distribution system: Annual report.",
+     "removed": false,
+     "citation": "49 CFR 191.11",
+     "url": "https://www.ecfr.gov/on/2026-12-29/title-49/section-191.11"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-12-29",
+     "title": 49,
+     "part": "191",
+     "identifier": "191.17",
+     "name": "§ 191.17 Transmission systems; gathering systems; liquefied natural gas facilities; and underground natural gas storage facilities: Annual report.",
+     "removed": false,
+     "citation": "49 CFR 191.17",
+     "url": "https://www.ecfr.gov/on/2026-12-29/title-49/section-191.17"
+    },
+    {
+     "kind": "amendment",
+     "date": "2026-12-29",
+     "title": 49,
+     "part": "191",
+     "identifier": "191.29",
+     "name": "§ 191.29 National Pipeline Mapping System.",
+     "removed": false,
+     "citation": "49 CFR 191.29",
+     "url": "https://www.ecfr.gov/on/2026-12-29/title-49/section-191.29"
+    },
     {
      "kind": "final-rule",
      "date": "2026-12-29",
@@ -3790,7 +3823,7 @@
     "33 CFR 96, 101, 104, 155, 164"
    ],
    "counts": {
-    "amendments": 64,
+    "amendments": 63,
     "finalRules": 3,
     "proposedRules": 1,
     "openComments": 0
@@ -4553,17 +4586,6 @@
      "effective": "2026-10-26",
      "summary": "The Coast Guard is amending its merchant mariner training regulations to implement amendments to the International Convention on Standards of Training, Certification and Watchkeeping for Seafarers, 1978, and the Seafarers' Training, Certification and Watchkeeping Code, to require personnel serving on U.S.-flagged passenger ships carrying more than 12 passengers on international voyages to complete passenger ship emergency familiarization. This final rule also expands the applicability of the required crowd management training to include specified ratings on passenger ships. These required trainings would promote the safety of life at sea.",
      "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19652/implementation-of-training-requirements-for-personnel-serving-on-us-flagged-passenger-ships-that"
-    },
-    {
-     "kind": "amendment",
-     "date": "2025-12-31",
-     "title": 33,
-     "part": "155",
-     "identifier": "155.1035",
-     "name": "§ 155.1035 Response plan requirements for manned vessels carrying oil as a primary cargo.",
-     "removed": false,
-     "citation": "33 CFR 155.1035",
-     "url": "https://www.ecfr.gov/on/2025-12-31/title-33/section-155.1035"
     }
    ]
   }
